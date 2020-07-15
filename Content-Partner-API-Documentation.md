@@ -3,7 +3,7 @@ Tickle.Life Content Partner API let's you get access to all stories published on
 
 - [All Content](https://github.com/ticklelife/docs/wiki/Content-Partner-API-Documentation#endpoint-for-all-content)
 - [Single Content](https://github.com/ticklelife/docs/wiki/Content-Partner-API-Documentation#endpoint-for-single-content)
-- [Response Codes](https://github.com/ticklelife/docs/tree/master/api#response-codes)
+- [Response Codes](https://github.com/ticklelife/docs/wiki/General-API-Guidelines#response-codes)
 
 
 ## Endpoint for All Content
